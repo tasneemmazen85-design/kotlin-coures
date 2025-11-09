@@ -42,4 +42,5 @@ fun main() {
     val text = readLine() ?: ""
     val reversed = text.reversed()
     println(reversed)
+    // hello
 }
